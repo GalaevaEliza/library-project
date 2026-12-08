@@ -65,3 +65,4 @@ def add_book(book: Book):
     cur.close()
     conn.close()
     return {"id": book_id, "title": book.title, "author": book.author}
+
